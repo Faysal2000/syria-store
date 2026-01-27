@@ -65,8 +65,8 @@ class CategoriesController extends Controller
                     'string',
                     'between:2,100',
                     'filter'
-                ]
-
+                ],
+                'status' => 'required|in:active,inactive'
 
             ]
         );
@@ -75,6 +75,7 @@ class CategoriesController extends Controller
         $category->name = $request->name;
         $category->slug = \Illuminate\Support\Str::slug($request->name);
         $category->description = $request->description;
+        $category->status = $request->status;
         $category->save();
 
         return redirect()->route('categories.index')

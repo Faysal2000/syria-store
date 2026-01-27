@@ -25,6 +25,8 @@
         <th>#</th>
         <th>name</th>
         <th>description</th>
+
+        <th>status</th>
         <th>Created Date</th>
 
         <th colspan="2">settings</th>
@@ -34,6 +36,7 @@
                 <td>{{ $category->id }}</td>
                 <td>{{ $category->name }}</td>
                 <td>{{ $category->description }}</td>
+                <td>{{ $category->status }}</td>
                 <td>{{ $category->created_at }}</td>
                 <td>
                     <a href="{{ route('categories.edit', $category->id) }}">
@@ -67,18 +70,18 @@
         }
 
         /* .btn {
-                                                                                            display: block;
-                                                                                            width: 100px;
-                                                                                            margin: 0 auto;
-                                                                                            margin-bottom: 20px;
-                                                                                            margin-top: 40px;
-                                                                                            text-align: center;
-                                                                                            background-color: blue;
-                                                                                            text-decoration: none;
-                                                                                            color: white;
-                                                                                            border-radius: 30px;
-                                                                                            padding: 4px 30px;
-                                                                                        } */
+                                                                                                                    display: block;
+                                                                                                                    width: 100px;
+                                                                                                                    margin: 0 auto;
+                                                                                                                    margin-bottom: 20px;
+                                                                                                                    margin-top: 40px;
+                                                                                                                    text-align: center;
+                                                                                                                    background-color: blue;
+                                                                                                                    text-decoration: none;
+                                                                                                                    color: white;
+                                                                                                                    border-radius: 30px;
+                                                                                                                    padding: 4px 30px;
+                                                                                                                } */
 
         .alret {
             background-color: green;

@@ -23,9 +23,7 @@
         @enderror
     </div>
 
-    <x-form.select name="status" label="Status" :options="[
+    <x-form.select label="Status" name="status" :options="[
         'active' => 'Active',
         'inactive' => 'Inactive',
-    ]" :selected="$category->status ?? '?active'" />
-
-    />
+    ]" :selected="$category->status ?? 'active'" />
